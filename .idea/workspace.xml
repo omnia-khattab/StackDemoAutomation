@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="68a5c83a-2480-423a-ab33-85baccd14dba" name="Changes" comment="uploading project files">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/pages/ProductPage.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/pages/ProductPage.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/tests/ProductTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/tests/ProductTest.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 5
+}</component>
+  <component name="ProjectId" id="3Mt7c0OjrgGoCjw4cStbD1A1BJm" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "RunOnceActivity.OpenProjectViewOnStart": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "TestNG.ProductPage.clickMultipleBrandFilters.executor": "Run",
+    "TestNG.ProductTest.clickMultipleBrandFilters.executor": "Run",
+    "TestNG.ProductTest.executor": "Run",
+    "TestNG.ProductTest.verifyProductPageIsLoadedCorrectly.executor": "Run",
+    "TestNG.ProductTest.verifyThatProductAddedToCartAndCartCountIsUpdated.executor": "Run",
+    "TestNG.ProductTest.verifyThatProductDetailsAreDisplayedCorrectly.executor": "Run",
+    "TestNG.ProductTest.verifyThatProductSortingIsWorkingCorrectly.executor": "Run",
+    "TestNG.ProductTest.verifyThatSelectingMultipleBrandsIsWorkingCorrectly.executor": "Run",
+    "TestNG.ProductTest.verifyThatSortingAndFilterAreWorkingTogether.executor": "Run",
+    "git-widget-placeholder": "master",
+    "ignore.virus.scanning.warn.message": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "D:/DEPI Software Testing/IntelliJ Projects/AutomationGraduationProject",
+    "onboarding.tips.debug.path": "D:/DEPI Software Testing/IntelliJ Projects/AutomationGraduationProject/src/main/java/org/example/Main.java",
+    "settings.editor.selected.configurable": "preferences.pluginManager"
+  }
+}]]></component>
+  <component name="RunManager" selected="TestNG.ProductTest.verifyThatSelectingMultipleBrandsIsWorkingCorrectly">
+    <configuration name="ProductTest.clickMultipleBrandFilters" type="TestNG" temporary="true" nameIsGenerated="true">
+      <module name="AutomationGraduationProject" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="tests.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="tests" />
+      <option name="MAIN_CLASS_NAME" value="tests.ProductTest" />
+      <option name="METHOD_NAME" value="clickMultipleBrandFilters" />
+      <option name="TEST_OBJECT" value="METHOD" />
+      <properties />
+      <listeners />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ProductTest.verifyThatProductDetailsAreDisplayedCorrectly" type="TestNG" temporary="true" nameIsGenerated="true">
+      <module name="AutomationGraduationProject" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="tests.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="tests" />
+      <option name="MAIN_CLASS_NAME" value="tests.ProductTest" />
+      <option name="METHOD_NAME" value="verifyThatProductDetailsAreDisplayedCorrectly" />
+      <option name="TEST_OBJECT" value="METHOD" />
+      <properties />
+      <listeners />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ProductTest.verifyThatProductSortingIsWorkingCorrectly" type="TestNG" temporary="true" nameIsGenerated="true">
+      <module name="AutomationGraduationProject" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="tests.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="tests" />
+      <option name="MAIN_CLASS_NAME" value="tests.ProductTest" />
+      <option name="METHOD_NAME" value="verifyThatProductSortingIsWorkingCorrectly" />
+      <option name="TEST_OBJECT" value="METHOD" />
+      <properties />
+      <listeners />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ProductTest.verifyThatSelectingMultipleBrandsIsWorkingCorrectly" type="TestNG" temporary="true" nameIsGenerated="true">
+      <module name="AutomationGraduationProject" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="tests.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="tests" />
+      <option name="MAIN_CLASS_NAME" value="tests.ProductTest" />
+      <option name="METHOD_NAME" value="verifyThatSelectingMultipleBrandsIsWorkingCorrectly" />
+      <option name="TEST_OBJECT" value="METHOD" />
+      <properties />
+      <listeners />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ProductTest.verifyThatSortingAndFilterAreWorkingTogether" type="TestNG" temporary="true" nameIsGenerated="true">
+      <module name="AutomationGraduationProject" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="tests.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="tests" />
+      <option name="MAIN_CLASS_NAME" value="tests.ProductTest" />
+      <option name="METHOD_NAME" value="verifyThatSortingAndFilterAreWorkingTogether" />
+      <option name="TEST_OBJECT" value="METHOD" />
+      <properties />
+      <listeners />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="TestNG.ProductTest.verifyThatSelectingMultipleBrandsIsWorkingCorrectly" />
+        <item itemvalue="TestNG.ProductTest.verifyThatSortingAndFilterAreWorkingTogether" />
+        <item itemvalue="TestNG.ProductTest.clickMultipleBrandFilters" />
+        <item itemvalue="TestNG.ProductTest.verifyThatProductSortingIsWorkingCorrectly" />
+        <item itemvalue="TestNG.ProductTest.verifyThatProductDetailsAreDisplayedCorrectly" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="68a5c83a-2480-423a-ab33-85baccd14dba" name="Changes" comment="" />
+      <created>1796158088094</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796158088094</updated>
+    </task>
+    <task id="LOCAL-00001" summary="uploading project files">
+      <option name="closed" value="true" />
+      <created>1796313662266</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1796313662266</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
+    <servers />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="uploading project files" />
+    <option name="LAST_COMMIT_MESSAGE" value="uploading project files" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/org/example/Main.java</url>
+          <line>7</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-method">
+          <url>file://$PROJECT_DIR$/src/test/java/tests/ProductTest.java</url>
+          <line>67</line>
+          <properties class="tests.ProductTest" method="verifyThatProductSortingIsWorkingCorrectly">
+            <option name="EMULATED" value="true" />
+            <option name="WATCH_EXIT" value="false" />
+          </properties>
+          <option name="timeStamp" value="2" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>
