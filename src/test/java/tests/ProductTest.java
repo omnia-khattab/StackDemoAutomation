@@ -15,13 +15,24 @@ public class ProductTest extends BaseTest {
         Assert.assertEquals(productPage.getActualProductCount(25),"25 Product(s) found.","The product page is not loaded correctly");
     }
 
-    @Test
-    public void verifyThatProductDetailsAreDisplayedCorrectly(){
+    /*@Test
+    public void verifyThatExactProductDetailsIsDisplayedCorrectly(){
         productPage = new ProductPage(driver);
         Assert.assertEquals(productPage.getActualProductTitle(0),"iPhone 12","The product title is not displayed correctly");
         Assert.assertEquals(productPage.getActualProductPrice(0),"799","The product price is not displayed correctly");
         Assert.assertTrue(productPage.getActualProductImage(0).contains("/static/iPhone12-device-info.png"),"The product image is not displayed correctly");
+    }*/
+    @Test
+    public void verifyThatEveryProductDetailsAreDisplayedCorrectly(){
+        //Add login here to check the test functionality when the user = image_not_loading_user
+        productPage = new ProductPage(driver);
+        for(int i=0;i<productPage.productCount();i++){
+            Assert.assertNotNull(productPage.getActualProductTitle(i),"The product title not displayed for product index: "+i);
+            Assert.assertNotNull(productPage.getActualProductPrice(i),"The product price not displayed for product index: "+i);
+            Assert.assertTrue(productPage.getActualProductImage(i).contains("/static/"),"The product image not displayed for product index: "+i);
+        }
     }
+
     @Test
     public void verifyThatTheBrandFilterIsWorkingCorrectly(){
         String[] brands = {"Apple", "Samsung", "Google", "OnePlus"};

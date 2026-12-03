@@ -23,6 +23,7 @@ public class ProductPage {
     By productPrice = By.cssSelector(".shelf-item__price .val b"); //list of product prices
     By productImage = By.cssSelector(".shelf-item__thumb img"); //list of product images
 
+    By productCard = By.cssSelector(".shelf-item"); //list of product items
     public ProductPage(WebDriver driver){
         this.driver = driver;
         wait = new WebDriverWait(driver, Duration.ofSeconds(20));
@@ -40,13 +41,24 @@ public class ProductPage {
         List<WebElement> productTitles = driver.findElements(productTitle);
         return productTitles.get(index).getText();
     }
+    /* public String getExpectedProductTitle(int index){
+        return driver.findElements(productTitle).get(index).getText();
+    }*/
     public String getActualProductPrice(int index) {
         List<WebElement> productPrices = driver.findElements(productPrice);
         return productPrices.get(index).getText();
     }
+
     public String getActualProductImage(int index) {
         List<WebElement> productImages = driver.findElements(productImage);
         return productImages.get(index).getAttribute("src");
+    }
+
+    public List<WebElement> getAllProduct() {
+        return driver.findElements(productCard);
+    }
+    public int productCount() {
+        return getAllProduct().size();
     }
 
     /***********************************************FILTER PRODUCT BY BRAND********************************************/
@@ -95,7 +107,7 @@ public class ProductPage {
             case "google":
                 return titleText.contains("pixel");
             case "oneplus":
-                return titleText.contains("oneplus") || titleText.contains("one plus");
+                return titleText.contains("one plus");
             default:
                 return titleText.contains(brand);
         }
