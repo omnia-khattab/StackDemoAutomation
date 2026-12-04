@@ -22,8 +22,13 @@ public class ProductPage {
     By productTitle = By.cssSelector(".shelf-item__title"); //list of product titles
     By productPrice = By.cssSelector(".shelf-item__price .val b"); //list of product prices
     By productImage = By.cssSelector(".shelf-item__thumb img"); //list of product images
-
     By productCard = By.cssSelector(".shelf-item"); //list of product items
+
+    //Sign-in
+    By signInButtonBy = By.id("signin");
+    By loggedInUsernameBy = By.className("username");
+    String expectedLogoutText = "Logout";
+
     public ProductPage(WebDriver driver){
         this.driver = driver;
         wait = new WebDriverWait(driver, Duration.ofSeconds(20));
@@ -181,8 +186,32 @@ public class ProductPage {
         return driver.findElement(cartCount).getText();
     }
 
+   /*************************************************Sign-in & Logout****************************************************/
 
+   public SignInPage navigateToSignInPage() {
+       wait.until(ExpectedConditions.elementToBeClickable(signInButtonBy)).click();
+       return new SignInPage(driver);
+   }
 
+    public String getLoggedInUsername() {
+        return wait.until(ExpectedConditions.visibilityOfElementLocated(loggedInUsernameBy)).getText();
+    }
+
+    public String getSignInButtonText() {
+        return driver.findElement(signInButtonBy).getText();
+    }
+
+    public String getExpectedLogoutText() {
+        return expectedLogoutText;
+    }
+
+    public boolean isUserLoggedIn() {
+        return !driver.findElements(loggedInUsernameBy).isEmpty();
+    }
+
+    public void clickLogout() {
+        driver.findElement(signInButtonBy).click();
+    }
 
 
 

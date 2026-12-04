@@ -7,7 +7,6 @@ import org.testng.annotations.Test;
 import pages.ProductPage;
 
 public class ProductTest extends BaseTest {
-    ProductPage productPage;
     //verify that the product page is loaded correctly
     @Test
     public void verifyProductPageIsLoadedCorrectly(){
@@ -22,9 +21,18 @@ public class ProductTest extends BaseTest {
         Assert.assertEquals(productPage.getActualProductPrice(0),"799","The product price is not displayed correctly");
         Assert.assertTrue(productPage.getActualProductImage(0).contains("/static/iPhone12-device-info.png"),"The product image is not displayed correctly");
     }*/
-    @Test
-    public void verifyThatEveryProductDetailsAreDisplayedCorrectly(){
+    @DataProvider(name="users")
+    public Object[][] users(){
+        return new Object[][]{
+                {"demouser","testingisfun99"},
+                {"image_not_loading_user","testingisfun99"}
+        };
+    }
+    @Test(dataProvider = "users")
+    public void verifyThatEveryProductDetailsAreDisplayedCorrectly(String username, String password){
         //Add login here to check the test functionality when the user = image_not_loading_user
+        signInPage = productPage.navigateToSignInPage();
+        signInPage.loginBy(username, password);
         productPage = new ProductPage(driver);
         for(int i=0;i<productPage.productCount();i++){
             Assert.assertNotNull(productPage.getActualProductTitle(i),"The product title not displayed for product index: "+i);
