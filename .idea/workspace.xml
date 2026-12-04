@@ -4,14 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="68a5c83a-2480-423a-ab33-85baccd14dba" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/baseTests/BaseTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/baseTests/BaseTest.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/pages/ProductPage.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/pages/ProductPage.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/pages/SignInPage.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/pages/SignInPage.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/tests/ProductTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/tests/ProductTest.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/tests/SignInTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/tests/SignInTest.java" afterDir="false" />
-    </list>
+    <list default="true" id="68a5c83a-2480-423a-ab33-85baccd14dba" name="Changes" comment="Adding sign page, sign test &amp; adding login function to product test page" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -181,7 +174,15 @@
       <option name="project" value="LOCAL" />
       <updated>1796313662266</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="Adding sign page, sign test &amp; adding login function to product test page">
+      <option name="closed" value="true" />
+      <created>1796395463306</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1796395463306</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -197,7 +198,8 @@
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="uploading project files" />
-    <option name="LAST_COMMIT_MESSAGE" value="uploading project files" />
+    <MESSAGE value="Adding sign page, sign test &amp; adding login function to product test page" />
+    <option name="LAST_COMMIT_MESSAGE" value="Adding sign page, sign test &amp; adding login function to product test page" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
@@ -209,7 +211,7 @@
         </line-breakpoint>
         <line-breakpoint enabled="true" type="java-method">
           <url>file://$PROJECT_DIR$/src/test/java/tests/ProductTest.java</url>
-          <line>87</line>
+          <line>86</line>
           <properties class="tests.ProductTest" method="verifyThatProductSortingIsWorkingCorrectly">
             <option name="EMULATED" value="true" />
             <option name="WATCH_EXIT" value="false" />
@@ -218,7 +220,7 @@
         </line-breakpoint>
         <line-breakpoint enabled="true" type="java-method">
           <url>file://$PROJECT_DIR$/src/test/java/tests/ProductTest.java</url>
-          <line>114</line>
+          <line>113</line>
           <properties class="tests.ProductTest" method="verifyThatSortingAndFilterAreWorkingTogether">
             <option name="EMULATED" value="true" />
             <option name="WATCH_EXIT" value="false" />
